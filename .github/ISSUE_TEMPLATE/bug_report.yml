@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a problem in Labs.
+body:
+- type: markdown
+  attributes:
+    value: Use synthetic examples. Omit personal data, secrets and private links.
+- type: dropdown
+  id: area
+  attributes:
+    label: Affected area
+    description: Choose the closest match.
+    options:
+    - exercises
+    - fixtures
+    - verification
+    - Repository documentation
+  validations:
+    required: true
+- type: textarea
+  id: context
+  attributes:
+    label: Problem and impact
+    description: Who is affected and why?
+  validations:
+    required: true
+- type: textarea
+  id: steps
+  attributes:
+    label: Steps to reproduce
+    description: Include the path and relevant conditions.
+  validations:
+    required: true
+- type: textarea
+  id: expected
+  attributes:
+    label: Expected result
+    description: Repeat from a clean setup, compare expected and observed results, then verify cleanup.
+  validations:
+    required: true
+- type: textarea
+  id: observed
+  attributes:
+    label: Observed result
+    description: Use a sanitized example.
+  validations:
+    required: true
